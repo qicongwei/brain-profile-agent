@@ -1,0 +1,23 @@
+# 第三方权重与二进制（体积过大，按 README 单独获取）
+models/
+vendor/ort/*.wasm
+
+# 构建脚本产生的中间文件
+src/scripts/_out/
+src/scripts/*.bak
+src/scripts/*.orig
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 编辑器
+.vscode/
+.idea/
+.workbuddy/
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
